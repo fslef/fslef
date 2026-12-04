@@ -33,7 +33,6 @@
 - [ios](#ios)
 - [json](#json)
 - [kubernetes](#kubernetes)
-- [large-language-models](#large-language-models)
 - [llm](#llm)
 - [macos](#macos)
 - [microsoft](#microsoft)
@@ -241,10 +240,6 @@
 - [tenable/terrascan](https://github.com/tenable/terrascan) - Detect compliance and security violations across Infrastructure as Code to mitigate risk before provisioning cloud native infrastructure.
 - [GoogleCloudPlatform/terraformer](https://github.com/GoogleCloudPlatform/terraformer) - CLI tool to generate terraform files from existing infrastructure (reverse Terraform). Infrastructure to Code
 - [turbot/steampipe](https://github.com/turbot/steampipe) - Zero-ETL, infinite possibilities. Live query APIs, code & more with SQL. No DB required.
-
-## large-language-models 
-
-- [protectai/llm-guard](https://github.com/protectai/llm-guard) - The Security Toolkit for LLM Interactions
 
 ## llm 
 
